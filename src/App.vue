@@ -51,123 +51,8 @@
             </div>
           </div>
         </div>
-        <div class="cart-list-item">
-          <img
-            :src="shoppingCartItems[1].image"
-            :alt="shoppingCartItems[1].productName"
-            class="product-image"
-          />
-          <div class="item-details-with-actions">
-            <div class="item-details">
-              <h2>{{ shoppingCartItems[1].productName }}</h2>
-              <p class="price">${{ shoppingCartItems[1].price }}</p>
-              <p class="in-stock-status">
-                <i class="fa-solid fa-check"></i> In stock
-              </p>
-            </div>
-            <div class="item-actions">
-              <div class="quantity-selector">
-                <button class="quantity-change-button">−</button>
-                <input
-                  type="text"
-                  class="quantity-input"
-                  :value="shoppingCartItems[1].quantity"
-                  aria-label="quantity"
-                />
-                <button class="quantity-change-button">+</button>
-              </div>
-              <button class="remove-item">✕</button>
-            </div>
-          </div>
-        </div>
-        <div class="cart-list-item">
-          <img
-            :src="shoppingCartItems[2].image"
-            :alt="shoppingCartItems[2].productName"
-            class="product-image"
-          />
-          <div class="item-details-with-actions">
-            <div class="item-details">
-              <h2>{{ shoppingCartItems[2].productName }}</h2>
-              <p class="price">${{ shoppingCartItems[2].price }}</p>
-              <p class="on-backorder-status">
-                <i class="fa-solid fa-hourglass-half"></i> On backorder
-              </p>
-            </div>
-            <div class="item-actions">
-              <div class="quantity-selector">
-                <button class="quantity-change-button">−</button>
-                <input
-                  type="text"
-                  class="quantity-input"
-                  :value="shoppingCartItems[2].quantity"
-                  aria-label="quantity"
-                />
-                <button class="quantity-change-button">+</button>
-              </div>
-              <button class="remove-item">✕</button>
-            </div>
-          </div>
-        </div>
-        <div class="cart-list-item">
-          <img
-            :src="shoppingCartItems[3].image"
-            :alt="shoppingCartItems[3].productName"
-            class="product-image"
-          />
-          <div class="item-details-with-actions">
-            <div class="item-details">
-              <h2>{{ shoppingCartItems[3].productName }}</h2>
-              <p class="price">${{ shoppingCartItems[3].price }}</p>
-              <p class="in-stock-status">
-                <i class="fa-solid fa-check"></i> In stock
-              </p>
-            </div>
-            <div class="item-actions">
-              <div class="quantity-selector">
-                <button class="quantity-change-button">−</button>
-                <input
-                  type="text"
-                  class="quantity-input"
-                  :value="shoppingCartItems[3].quantity"
-                  aria-label="quantity"
-                />
-                <button class="quantity-change-button">+</button>
-              </div>
-              <button class="remove-item">✕</button>
-            </div>
-          </div>
-        </div>
-        <div class="cart-list-item">
-          <img
-            src="@/assets/img/Nimbus2000.jpg"
-            alt="Nimbus 2000"
-            class="product-image"
-          />
-          <div class="item-details-with-actions">
-            <div class="item-details">
-              <h2>Nimbus 2000</h2>
-              <p class="price">$5000</p>
-              <p class="in-stock-status">
-                <i class="fa-solid fa-check"></i> In stock
-              </p>
-            </div>
-            <div class="item-actions">
-              <div class="quantity-selector">
-                <button class="quantity-change-button">−</button>
-                <input
-                  type="text"
-                  class="quantity-input"
-                  value="1"
-                  aria-label="quantity"
-                />
-                <button class="quantity-change-button">+</button>
-              </div>
-              <button class="remove-item">✕</button>
-            </div>
-          </div>
-        </div>
       </div>
+
       <div class="order-summary">
         <h2>Order summary</h2>
         <button
@@ -243,7 +128,7 @@ let shoppingCartItems = ref([
     price: 5000,
     isInstock: true,
     quantity: 1,
-    image: "src/assets/img/Nimbus2000.png",
+    image: "src/assets/img/Nimbus2000.jpg",
   },
 ]);
 
